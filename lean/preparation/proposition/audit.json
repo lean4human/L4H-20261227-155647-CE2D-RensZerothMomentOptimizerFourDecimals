@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lower boundary is included and the upper boundary is excluded. The universal comparison includes positive ratios outside the small interval, and allows ties.",
+      "clause": "exact-scope",
+      "conclusion": "The optimizer is required at 1.20555 inclusive and below 1.20565, and the universal inequality certifies an actual global maximizer.",
+      "definitions": "For each weight equal to twice its index plus one, substituting each spectral coordinate expressed as the square root of its weight times the corresponding variational coordinate into equation (7) gives the weighted norm, the two pairing summands, and the subtraction of twice the squared variational coordinate times the transfer sum from 1 through i. The equality case of the Kronecker factor removes the zero-transfer term.",
+      "dependencies": "Lemma 2(d) identifies the operator top with the supremum of its finite compressions. Its density proof justifies ranging over every finite size and every normalized vector, with no fixed cutoff.",
+      "hypotheses": "The model is the linearized isotropic Einstein case with zero Coulomb pseudopotential. The ratios in the target are positive reals, so the quotients are defined and the Einstein kernel is positive and summable.",
+      "nonvacuity": "The interval contains the exact rational 1.2056 and the comparative domain includes unit ratio. This numerical candidate does not imply that a maximum exists there.",
+      "quantifiers": "The conclusion quantifies existentially over a positive real v in the reported interval and requires the ratio there to dominate its value at every real positive u.",
+      "scope_and_credit": "The definitions and the unresolved certification are attributed to Davis Rens in the fixed v1. Equation (7) credits the operator model to Kiessling, Altshuler, and Yuzbashyan. The source has no certified solution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "92ac8d0812fd3bb5f3dafbdccad71147858516d88291b0b997274aeb9b160c19",
+  "repository": "lean4human/L4H-20261227-155647-CE2D-RensZerothMomentOptimizerFourDecimals",
+  "reviewer_operation": "site-review-KB7U0qqruL6ZSREkRRc0P-lRTXYMfdkGiCRQYPaxu3Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source quotation on page 19 introduces the open problem of certifying the zeroth-order constant. Page 10 after Theorem 8 explicitly gives an uncertified maximizer near 1.2056. The exact Lean conclusion includes both localization and global attainment. Lemma 2(d) identifies the operator top with the supremum of its finite compressions. Its density proof justifies ranging over every finite size and every normalized vector, with no fixed cutoff.",
+  "source_digest": "d265ca8a33bbb60cc67949989a8ca44495f3f01a1d1188bd4430eae4fed13b83",
+  "target_id": "proposition"
+}
