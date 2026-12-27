@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9ffd85d8da603710c4e45ed00b77348acd67091791ab6c35a89efaf55074b2c9",
-      "source": {
-        "revision": "f251db4f82ddf0e9e49a015d6bf5893da6c6dfb2",
-        "path": "README.md",
-        "sha256": "d265ca8a33bbb60cc67949989a8ca44495f3f01a1d1188bd4430eae4fed13b83",
-        "authors": [
-          "Davis Rens"
-        ],
-        "locator": "Section 8 item iv, page 19, certification context; reported optimizer after Theorem 8, page 10",
-        "prior_credit": "Rens reports a maximizing ratio near 1.2056 and states that this numerical value is uncertified in the paragraph immediately after Theorem 8. The interval specifies that reported precision."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist a maximizing ratio $v$ for $h(v)/v$ with $1.20555\\le v<1.20565$? The interval specifies rounding to the value $1.2056$ reported after Theorem 8.",
@@ -35,7 +23,43 @@
           "title": "爱因斯坦零阶矩最大点的四位小数定位",
           "value": "固定原文问题的量词、归一化与解释。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The endpoints zero and infinity are limiting cases, and the spectral comparison is only at positive ratios.",
+        "correspondence": {
+          "conclusion": "The value of the largest ratio and the location where it occurs are separate questions. Locating an optimizer would test the reported Einstein frequency.",
+          "correspondence": "This fixes the quantifier, normalization and interpretation of the selected source question.",
+          "definitions": "The paper defines the Einstein top spectral value by a self-adjoint pairing operator with diagonal renormalization. The Lean file takes a supremum over finite-support Rayleigh values.",
+          "hypotheses": "All spectral ratios are strictly positive.",
+          "reviewer": "site-review-KB7U0qqruL6ZSREkRRc0P-lRTXYMfdkGiCRQYPaxu3Y",
+          "scope": "The exact infinite attractive operator of the source.",
+          "source_statement": "The value of the largest ratio and the location where it occurs are separate questions. Locating an optimizer would test the reported Einstein frequency."
+        },
+        "dependencies": "The source proves operator boundedness and the Rayleigh characterization. Finite support is dense in the unit sphere.",
+        "domains": "Positive real ratios in the isotropic Einstein model and the real moment order in the stated range.",
+        "evidence": {
+          "audit_sha256": "ce457c5ce25ca05820c135d5f996b64014075afc25c50ae5ce8a28858cc22ace",
+          "owner_pull_request": 1,
+          "proposal_sha256": "92ac8d0812fd3bb5f3dafbdccad71147858516d88291b0b997274aeb9b160c19"
+        },
+        "nonvacuity": "The first Matsubara frequency gives a positive single-coordinate test vector at every positive ratio.",
+        "preparer": "site-publication-f251db4f82ddf0e9e49a015d6bf5893da6c6dfb2",
+        "reviewer": "site-review-KB7U0qqruL6ZSREkRRc0P-lRTXYMfdkGiCRQYPaxu3Y",
+        "source_sha256": "d265ca8a33bbb60cc67949989a8ca44495f3f01a1d1188bd4430eae4fed13b83",
+        "target_digest": "9ffd85d8da603710c4e45ed00b77348acd67091791ab6c35a89efaf55074b2c9"
+      },
+      "source": {
+        "authors": [
+          "Davis Rens"
+        ],
+        "locator": "Section 8 item iv, page 19, certification context; reported optimizer after Theorem 8, page 10",
+        "path": "README.md",
+        "prior_credit": "Rens reports a maximizing ratio near 1.2056 and states that this numerical value is uncertified in the paragraph immediately after Theorem 8. The interval specifies that reported precision.",
+        "revision": "f251db4f82ddf0e9e49a015d6bf5893da6c6dfb2",
+        "sha256": "d265ca8a33bbb60cc67949989a8ca44495f3f01a1d1188bd4430eae4fed13b83"
+      },
+      "state": "ready",
+      "target_digest": "9ffd85d8da603710c4e45ed00b77348acd67091791ab6c35a89efaf55074b2c9"
     }
   }
 }
