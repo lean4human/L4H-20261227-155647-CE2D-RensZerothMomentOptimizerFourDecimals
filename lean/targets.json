@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-155647-CE2D-RensZerothMomentOptimizerFourDecimals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9ffd85d8da603710c4e45ed00b77348acd67091791ab6c35a89efaf55074b2c9",
+      "source": {
+        "revision": "f251db4f82ddf0e9e49a015d6bf5893da6c6dfb2",
+        "path": "README.md",
+        "sha256": "d265ca8a33bbb60cc67949989a8ca44495f3f01a1d1188bd4430eae4fed13b83",
+        "authors": [
+          "Davis Rens"
+        ],
+        "locator": "Section 8 item iv, page 19, certification context; reported optimizer after Theorem 8, page 10",
+        "prior_credit": "Rens reports a maximizing ratio near 1.2056 and states that this numerical value is uncertified in the paragraph immediately after Theorem 8. The interval specifies that reported precision."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a maximizing ratio $v$ for $h(v)/v$ with $1.20555\\le v<1.20565$? The interval specifies rounding to the value $1.2056$ reported after Theorem 8.",
+          "title": "Four-decimal location of an Einstein zeroth-moment maximizer",
+          "value": "This fixes the quantifier, normalization and interpretation of the selected source question."
+        },
+        "zh": {
+          "statement": "使 $h(v)/v$ 取到最大值的比值中，是否有 $1.20555\\le v<1.20565$ 的比值？这个区间对应定理 8 后所报的四位小数 $1.2056$。",
+          "title": "爱因斯坦零阶矩最大点的四位小数定位",
+          "value": "固定原文问题的量词、归一化与解释。"
+        }
+      }
+    }
+  }
 }
