@@ -1,0 +1,103 @@
+import Target
+import FromGrid741
+import Cover741LeftFrom0To23
+import Cover741LeftFrom23To47
+import Cover741LeftFrom47To71
+import Cover741LeftFrom71To95
+import Cover741LeftFrom95To114
+import Cover741LeftFrom114To120
+import Cover741LeftFrom120To124
+import Cover741LeftFrom124To127
+import Cover741LeftFrom127To129
+import Cover741LeftFrom129To131
+import Cover741LeftFrom131To132
+import Cover741LeftFrom132To133
+import Cover741LeftFrom133To134
+import Cover741LeftFrom134To135
+import Cover741LeftFrom135To136
+import Cover741LeftFrom136To137
+import Cover741LeftFrom137To138
+import Cover741LeftFrom138To139
+import Cover741LeftFrom139To140
+import Cover741LeftFrom140To141
+import Cover741LeftFrom141To142
+import Cover741LeftFrom142To143
+import Cover741LeftFrom143To144
+import Cover741LeftFrom144To145
+import Cover741LeftFrom145To146
+import Cover741LeftFrom146To147
+import Cover741LeftFrom147To148
+import Cover741LeftFrom148To149
+import Cover741LeftFrom149To150
+import Cover741LeftFrom150To151
+import Cover741LeftFrom151To152
+import Cover741LeftFrom152To153
+import Cover741LeftFrom153To154
+import Cover741LeftFrom154To155
+import Cover741LeftFrom155To156
+import Cover741LeftFrom156To157
+import Cover741LeftFrom157To158
+import Cover741LeftFrom158To159
+import Cover741LeftFrom159To160
+import Cover741LeftFrom160To161
+import Cover741LeftFrom161To162
+import Cover741LeftFrom162To163
+import Cover741LeftFrom163To164
+import Cover741LeftFrom164To165
+import Cover741LeftFrom165To166
+import Cover741LeftFrom166To167
+import Cover741LeftFrom167To168
+import Cover741LeftFrom168To169
+import Cover741LeftFrom169To170
+import Cover741LeftFrom170To171
+import Cover741RightFrom0To1
+import Cover741RightFrom1To2
+import Cover741RightFrom2To3
+import Cover741RightFrom3To4
+import Cover741RightFrom4To5
+import Cover741RightFrom5To6
+import Cover741RightFrom6To7
+import Cover741RightFrom7To8
+import Cover741RightFrom8To9
+import Cover741RightFrom9To10
+import Cover741RightFrom10To11
+import Cover741RightFrom11To12
+import Cover741RightFrom12To13
+import Cover741RightFrom13To14
+import Cover741RightFrom14To15
+import Cover741RightFrom15To16
+import Cover741RightFrom16To17
+import Cover741RightFrom17To18
+import Cover741RightFrom18To19
+import Cover741RightFrom19To20
+import Cover741RightFrom20To21
+import Cover741RightFrom21To22
+import Cover741RightFrom22To23
+import Cover741RightFrom23To24
+import Cover741RightFrom24To25
+import Cover741RightFrom25To26
+import Cover741RightFrom26To27
+import Cover741RightFrom27To28
+import Cover741RightFrom28To29
+import Cover741RightFrom29To31
+import Cover741RightFrom31To33
+import Cover741RightFrom33To36
+import Cover741RightFrom36To40
+import Cover741RightFrom40To47
+import Cover741RightFrom47To71
+import Cover741RightFrom71To95
+import Cover741RightFrom95To119
+import Cover741RightFrom119To143
+import Cover741RightFrom143To167
+import Cover741RightFrom167To172
+
+open RensLocation
+
+theorem wishpool_solution : wishpool_target_prop := by
+  apply fromGrid741
+  · have h := (glue (glue (glue (glue (glue Cover741LeftFrom0To23.covered (glue Cover741LeftFrom23To47.covered Cover741LeftFrom47To71.covered)) (glue Cover741LeftFrom71To95.covered (glue Cover741LeftFrom95To114.covered Cover741LeftFrom114To120.covered))) (glue (glue Cover741LeftFrom120To124.covered (glue Cover741LeftFrom124To127.covered Cover741LeftFrom127To129.covered)) (glue Cover741LeftFrom129To131.covered (glue Cover741LeftFrom131To132.covered Cover741LeftFrom132To133.covered)))) (glue (glue (glue Cover741LeftFrom133To134.covered (glue Cover741LeftFrom134To135.covered Cover741LeftFrom135To136.covered)) (glue Cover741LeftFrom136To137.covered (glue Cover741LeftFrom137To138.covered Cover741LeftFrom138To139.covered))) (glue (glue Cover741LeftFrom139To140.covered (glue Cover741LeftFrom140To141.covered Cover741LeftFrom141To142.covered)) (glue (glue Cover741LeftFrom142To143.covered Cover741LeftFrom143To144.covered) (glue Cover741LeftFrom144To145.covered Cover741LeftFrom145To146.covered))))) (glue (glue (glue (glue Cover741LeftFrom146To147.covered (glue Cover741LeftFrom147To148.covered Cover741LeftFrom148To149.covered)) (glue Cover741LeftFrom149To150.covered (glue Cover741LeftFrom150To151.covered Cover741LeftFrom151To152.covered))) (glue (glue Cover741LeftFrom152To153.covered (glue Cover741LeftFrom153To154.covered Cover741LeftFrom154To155.covered)) (glue Cover741LeftFrom155To156.covered (glue Cover741LeftFrom156To157.covered Cover741LeftFrom157To158.covered)))) (glue (glue (glue Cover741LeftFrom158To159.covered (glue Cover741LeftFrom159To160.covered Cover741LeftFrom160To161.covered)) (glue Cover741LeftFrom161To162.covered (glue Cover741LeftFrom162To163.covered Cover741LeftFrom163To164.covered))) (glue (glue Cover741LeftFrom164To165.covered (glue Cover741LeftFrom165To166.covered Cover741LeftFrom166To167.covered)) (glue (glue Cover741LeftFrom167To168.covered Cover741LeftFrom168To169.covered) (glue Cover741LeftFrom169To170.covered Cover741LeftFrom170To171.covered))))))
+    norm_num at h ⊢
+    exact h
+  · have h := (glue (glue (glue (glue (glue Cover741RightFrom0To1.covered Cover741RightFrom1To2.covered) (glue Cover741RightFrom2To3.covered (glue Cover741RightFrom3To4.covered Cover741RightFrom4To5.covered))) (glue (glue Cover741RightFrom5To6.covered Cover741RightFrom6To7.covered) (glue Cover741RightFrom7To8.covered (glue Cover741RightFrom8To9.covered Cover741RightFrom9To10.covered)))) (glue (glue (glue Cover741RightFrom10To11.covered Cover741RightFrom11To12.covered) (glue Cover741RightFrom12To13.covered (glue Cover741RightFrom13To14.covered Cover741RightFrom14To15.covered))) (glue (glue Cover741RightFrom15To16.covered Cover741RightFrom16To17.covered) (glue Cover741RightFrom17To18.covered (glue Cover741RightFrom18To19.covered Cover741RightFrom19To20.covered))))) (glue (glue (glue (glue Cover741RightFrom20To21.covered Cover741RightFrom21To22.covered) (glue Cover741RightFrom22To23.covered (glue Cover741RightFrom23To24.covered Cover741RightFrom24To25.covered))) (glue (glue Cover741RightFrom25To26.covered Cover741RightFrom26To27.covered) (glue Cover741RightFrom27To28.covered (glue Cover741RightFrom28To29.covered Cover741RightFrom29To31.covered)))) (glue (glue (glue Cover741RightFrom31To33.covered Cover741RightFrom33To36.covered) (glue Cover741RightFrom36To40.covered (glue Cover741RightFrom40To47.covered Cover741RightFrom47To71.covered))) (glue (glue Cover741RightFrom71To95.covered Cover741RightFrom95To119.covered) (glue Cover741RightFrom119To143.covered (glue Cover741RightFrom143To167.covered Cover741RightFrom167To172.covered))))))
+    norm_num at h ⊢
+    exact h
